@@ -1,0 +1,10 @@
+# Compiled binaries & objects
+bin/
+*.o
+
+# Large generated PCAP datasets
+data/*.pcap
+
+# Large per-flow CSV exports & verification scratch
+results/verify/
+results/*_flows.csv

@@ -1,0 +1,50 @@
+[
+  {
+    "dataset": "Small",
+    "size_bytes": 58834755,
+    "size_mb": 56.11,
+    "packets": 100000,
+    "unique_flows": 2000,
+    "repeats": 5,
+    "parse_agg_mean_s": 0.053907,
+    "parse_agg_stdev_s": 0.065742,
+    "total_mean_s": 0.067879,
+    "total_stdev_s": 0.071286,
+    "total_min_s": 0.031643,
+    "total_max_s": 0.195043,
+    "throughput_mpps_mean": 3.54,
+    "throughput_mbs_mean": 1986.51
+  },
+  {
+    "dataset": "Medium",
+    "size_bytes": 294139684,
+    "size_mb": 280.51,
+    "packets": 500000,
+    "unique_flows": 10000,
+    "repeats": 5,
+    "parse_agg_mean_s": 0.585147,
+    "parse_agg_stdev_s": 0.136509,
+    "total_mean_s": 0.607703,
+    "total_stdev_s": 0.136051,
+    "total_min_s": 0.468939,
+    "total_max_s": 0.803185,
+    "throughput_mpps_mean": 0.89,
+    "throughput_mbs_mean": 499.2
+  },
+  {
+    "dataset": "Large",
+    "size_bytes": 883569878,
+    "size_mb": 842.64,
+    "packets": 1500000,
+    "unique_flows": 25000,
+    "repeats": 5,
+    "parse_agg_mean_s": 1.632323,
+    "parse_agg_stdev_s": 0.168433,
+    "total_mean_s": 1.665744,
+    "total_stdev_s": 0.161345,
+    "total_min_s": 1.509797,
+    "total_max_s": 1.897658,
+    "throughput_mpps_mean": 0.93,
+    "throughput_mbs_mean": 520.53
+  }
+]
