@@ -9,7 +9,7 @@ MP_BIN     := $(BIN_DIR)/mp_aggregator
 HYBRID_BIN := $(BIN_DIR)/hybrid_aggregator
 GEN_BIN    := $(BIN_DIR)/gen_pcap
 
-.PHONY: all clean test
+.PHONY: all clean test gui web demo
 
 all: $(SEQ_BIN) $(OMP_BIN) $(MP_BIN) $(HYBRID_BIN) $(GEN_BIN)
 
@@ -33,6 +33,15 @@ $(GEN_BIN): src/gen_pcap.cpp include/pcap_format.h | $(BIN_DIR)
 
 test: all
 	python3 scripts/validate_tshark.py
+
+gui: all
+	python3 scripts/pdc_gui.py
+
+web: all
+	python3 scripts/web_server.py
+
+demo: all
+	python3 scripts/live_demo.py
 
 clean:
 	rm -rf $(BIN_DIR)
